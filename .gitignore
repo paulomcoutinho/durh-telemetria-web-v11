@@ -1,0 +1,33 @@
+# Segredos e configuracao local
+.env
+.env.*
+.streamlit/secrets*.toml
+!.streamlit/secrets.toml.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Artefatos locais
+logs/
+*.log
+*.bak
+release_backups/
+dist/
+build/
+
+# Ferramentas e IDE
+.codex/
+.agents/
+.superpowers/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

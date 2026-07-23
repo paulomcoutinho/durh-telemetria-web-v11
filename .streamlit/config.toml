@@ -1,0 +1,17 @@
+# Tema ANA — paleta Águas Brasil / gov.br
+# standalone: ui_tema.py → StyleConfig (mapeamento § 4.1 da skill)
+
+[theme]
+primaryColor             = "#1351B4"   # --ana-primary (StyleConfig.PRIMARY_COLOR → gov.br)
+backgroundColor          = "#F3F6FB"   # --ana-bg      (StyleConfig.BACKGROUND_LIGHT)
+secondaryBackgroundColor = "#EFF4FC"   # --ana-primary-xlight (thead de tabelas)
+textColor                = "#071D41"   # --ana-navy    (StyleConfig.TEXT_DARK)
+font                     = "sans serif"
+
+[server]
+maxUploadSize        = 50
+enableXsrfProtection = true
+headless             = true
+
+[browser]
+gatherUsageStats = false

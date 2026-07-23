@@ -1,0 +1,46 @@
+# ── Controle de versão ────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Segredos e configurações locais ──────────────────────────────────────────
+.env
+.env.*
+.streamlit/secrets*.toml
+
+# ── Ambiente virtual Python ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.whl
+*.egg
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Ferramentas e IDE ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Testes e documentação ─────────────────────────────────────────────────────
+tests/
+docs/*
+!docs/metodologia_outliers_hidrometros.pdf
+*.md
+LICENSE
+
+# ── Docker (não copiar imagem dentro dela mesma) ─────────────────────────────
+Dockerfile
+.dockerignore
+docker-compose*.yml
