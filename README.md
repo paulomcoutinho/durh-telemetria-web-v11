@@ -900,6 +900,6 @@ Na edição de medidores, confirmar:
 
 ---
 
-> **Autor:** Equipe SFI/ANA  
+> **Autor:** Equipe COGED/STI/ANA  
 > **Última atualização:** Junho/2026  
 > **Versão documentada:** DURH Diária por Telemetria — Web 1.1.0
